@@ -21,6 +21,7 @@ setup(
     entry_points={
         'console_scripts': [
             'google_tts = rfa_speech_ros2.google_tts:main',
+            'google_sr = rfa_speech_ros2.google_sr:main',
         ],
     },
 )
