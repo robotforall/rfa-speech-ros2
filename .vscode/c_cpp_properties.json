@@ -1,0 +1,32 @@
+{
+  "configurations": [
+    {
+      "browse": {
+        "databaseFilename": "${workspaceFolder}/.vscode/browse.vc.db",
+        "limitSymbolsToIncludedHeaders": false
+      },
+      "includePath": [
+        "/home/mustar/colcon_ws/install/turtlebot3_gazebo/include/**",
+        "/home/mustar/colcon_ws/install/turtlebot3_fake_node/include/**",
+        "/home/mustar/colcon_ws/install/ros2_aruco_interfaces/include/**",
+        "/home/mustar/colcon_ws/install/open_manipulator_x_libs/include/**",
+        "/home/mustar/colcon_ws/install/robotis_manipulator/include/**",
+        "/home/mustar/colcon_ws/install/open_manipulator_msgs/include/**",
+        "/home/mustar/colcon_ws/install/mediapipe_msgs/include/**",
+        "/home/mustar/colcon_ws/install/dynamixel_workbench_toolbox/include/**",
+        "/home/mustar/colcon_ws/install/dynamixel_sdk_custom_interfaces/include/**",
+        "/home/mustar/colcon_ws/install/astra_camera/include/**",
+        "/home/mustar/colcon_ws/install/astra_camera_msgs/include/**",
+        "/home/mustar/colcon_ws/install/airobot_interfaces/include/**",
+        "/opt/ros/foxy/include/**",
+        "/usr/include/**"
+      ],
+      "name": "ros2",
+      "intelliSenseMode": "gcc-x64",
+      "compilerPath": "/usr/bin/gcc",
+      "cStandard": "gnu11",
+      "cppStandard": "c++17"
+    }
+  ],
+  "version": 4
+}
